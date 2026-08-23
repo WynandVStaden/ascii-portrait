@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.png
+!examples/*.png
+.venv/
+.DS_Store
